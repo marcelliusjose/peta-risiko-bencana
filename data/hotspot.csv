@@ -1,0 +1,686 @@
+country_std,disaster_type,alertlevel,latitude,longitude,year,month
+Afghanistan,Earthquake,Red,36.2,70.4,2000,1
+Indonesia,Earthquake,Orange,-1.105,123.573,2000,5
+Region/tidak teridentifikasi,Earthquake,Orange,-13.802,97.453,2000,6
+Papua New Guinea,Earthquake,Red,-4.001,152.327,2000,11
+Turkmenistan,Earthquake,Orange,39.7,54.9,2000,12
+India,Earthquake,Red,23.4,70.3,2001,1
+El Salvador,Earthquake,Red,13.049,-88.66,2001,1
+Afghanistan,Earthquake,Red,36.4,70.9,2001,2
+Peru,Earthquake,Orange,-16.265,-73.641,2001,6
+Vanuatu,Earthquake,Orange,-17.6,167.856,2002,1
+Afghanistan,Earthquake,Red,36.011,69.371,2002,3
+Philippines,Earthquake,Red,6.033,124.249,2002,3
+Tajikistan,Earthquake,Red,38.543,70.424,2002,3
+Afghanistan,Earthquake,Orange,35.88,69.25,2002,4
+Iran,Earthquake,Red,35.67,48.93,2002,6
+Argentina,Earthquake,Orange,-23.37,-66.14,2002,8
+Mexico,Earthquake,Orange,16.32,-97.2,2002,8
+Indonesia,Earthquake,Orange,-6.7,105.62,2002,8
+Indonesia,Earthquake,Orange,-2.47,137.0,2002,8
+Indonesia,Earthquake,Orange,-1.83,133.31,2002,8
+Papua New Guinea,Earthquake,Orange,-5.59,149.81,2002,8
+Indonesia,Earthquake,Orange,-1.26,121.34,2002,8
+Indonesia,Earthquake,Orange,-1.21,121.31,2002,8
+Off-shore,Earthquake,Orange,36.2,70.1,2002,9
+Off-shore,Earthquake,Orange,9.21,-84.09,2002,9
+Off-shore,Earthquake,Orange,-6.27,146.38,2002,9
+Off-shore,Earthquake,Orange,17.26,-100.29,2002,9
+Off-shore,Earthquake,Orange,32.09,49.23,2002,9
+Off-shore,Earthquake,Orange,16.97,-99.85,2002,9
+Argentina,Earthquake,Red,-31.41,-68.94,2002,9
+Off-shore,Earthquake,Orange,-1.56,133.93,2002,9
+Off-shore,Earthquake,Orange,13.24,93.16,2002,9
+Off-shore,Earthquake,Orange,-3.25,142.79,2002,9
+Off-shore,Earthquake,Orange,13.16,93.15,2002,9
+Off-shore,Earthquake,Red,13.09,93.11,2002,9
+Off-shore,Earthquake,Orange,-4.88,-80.56,2002,9
+The Democratic Republic of Congo,Earthquake,Red,-1.86,29.02,2002,10
+Indonesia,Earthquake,Orange,-7.36,107.32,2002,10
+Turkmenistan,Earthquake,Orange,38.38,54.7,2002,10
+Indonesia,Earthquake,Red,-3.59,140.11,2002,10
+India,Earthquake,Orange,13.25,93.02,2002,10
+Indonesia,Earthquake,Orange,-1.42,134.1,2002,10
+Philippines,Earthquake,Orange,7.27,126.61,2002,10
+Indonesia,Earthquake,Red,-3.14,131.9,2002,10
+Indonesia,Earthquake,Red,-1.57,134.5,2002,10
+Pakistan,Earthquake,Orange,35.407,74.549,2002,11
+Pakistan,Earthquake,Orange,35.71,74.9,2002,11
+Indonesia,Earthquake,Orange,-8.78,119.07,2002,11
+Philippines,Earthquake,Red,7.44,123.35,2002,12
+Papua New Guinea,Earthquake,Orange,-3.63,141.15,2002,12
+Indonesia,Earthquake,Orange,4.18,97.65,2002,12
+Argentina,Earthquake,Orange,-31.08,-68.27,2002,12
+Argentina,Earthquake,Orange,-31.23,-68.59,2002,12
+Afghanistan,Earthquake,Orange,35.71,69.87,2002,12
+China,Earthquake,Orange,39.68,75.19,2002,12
+Papua New Guinea,Earthquake,Orange,-5.07,151.06,2002,12
+Greece,Earthquake,Red,38.75,22.82,2003,1
+Argentina,Earthquake,Orange,-30.56,-65.04,2003,1
+Peru,Earthquake,Orange,-15.48,-73.94,2003,1
+Türkiye,Earthquake,Orange,39.52,39.78,2003,1
+Indonesia,Earthquake,Orange,0.37,123.38,2003,1
+Indonesia,Earthquake,Orange,-8.77,118.36,2003,1
+China,Earthquake,Orange,39.54,77.42,2003,2
+China,Earthquake,Red,40.72,77.5,2003,2
+China,Earthquake,Red,39.6,77.1,2003,2
+France,Earthquake,Orange,48.36,6.65,2003,2
+United States,Earthquake,Orange,34.32,-116.85,2003,2
+China,Earthquake,Orange,39.58,77.35,2003,3
+Afghanistan,Earthquake,Orange,35.96,70.6,2003,3
+Bhutan,Earthquake,Orange,27.26,89.24,2003,3
+Greece,Earthquake,Orange,37.0,21.86,2003,4
+Pakistan,Earthquake,Orange,36.16,73.4,2003,4
+Algeria,Earthquake,Orange,36.73,3.45,2003,5
+Algeria,Earthquake,Orange,36.87,3.7,2003,5
+Argentina,Earthquake,Orange,-31.23,-68.21,2003,5
+Indonesia,Earthquake,Orange,1.07,120.39,2003,5
+Japan,Earthquake,Red,38.93,141.51,2003,5
+Chile,Earthquake,Orange,-30.7,-71.49,2003,6
+Chile,Earthquake,Red,-30.55,-71.32,2003,6
+Chile,Earthquake,Orange,-30.66,-71.52,2003,6
+Bangladesh,Earthquake,Orange,22.81,92.35,2003,7
+Bangladesh,Earthquake,Orange,22.85,92.31,2003,7
+Chile,Earthquake,Orange,-28.17,-70.76,2003,7
+Türkiye,Earthquake,Orange,38.06,28.83,2003,7
+Japan,Earthquake,Orange,40.17,139.5,2003,7
+Japan,Earthquake,Orange,38.54,140.96,2003,7
+Japan,Earthquake,Red,40.87,142.6,2003,7
+Japan,Earthquake,Orange,38.4,140.95,2003,7
+Indonesia,Earthquake,Orange,0.13,124.5,2003,7
+Indonesia,Earthquake,Orange,-8.97,113.07,2003,8
+Guatemala,Earthquake,Orange,13.98,-91.07,2003,8
+China,Earthquake,Orange,38.45,101.4,2003,10
+Indonesia,Earthquake,Orange,-2.5,140.6,2003,10
+Indonesia,Earthquake,Orange,-8.96,123.57,2003,11
+Indonesia,Earthquake,Orange,0.62,122.39,2003,12
+Iran,Earthquake,Red,29.01,58.27,2003,12
+Myanmar,Earthquake,Orange,19.88,95.74,2003,12
+Indonesia,Earthquake,Orange,-3.22,127.22,2004,1
+Morocco,Earthquake,Orange,35.23,-3.96,2004,2
+Indonesia,Earthquake,Orange,-1.59,100.4,2004,2
+Philippines,Earthquake,Orange,11.25,124.4,2004,3
+Iran,Earthquake,Red,36.27,51.57,2004,5
+Philippines,Earthquake,Orange,6.58,126.47,2004,5
+Philippines,Earthquake,Orange,12.73,123.13,2004,6
+Indonesia,Earthquake,Orange,-2.4,104.02,2004,7
+Indonesia,Earthquake,Orange,-4.89,103.23,2004,10
+Indonesia,Earthquake,Orange,2.03,98.08,2004,11
+El Salvador,Earthquake,Orange,13.41,-90.05,2004,11
+India,Earthquake,Orange,12.31,92.52,2004,12
+Indonesia,Earthquake,Orange,5.2,94.71,2004,12
+Indonesia,Earthquake,Orange,4.71,95.18,2004,12
+India,Earthquake,Orange,12.36,92.5,2004,12
+Ecuador,Earthquake,Orange,-1.18,-81.11,2005,1
+Indonesia,Earthquake,Orange,2.93,95.56,2005,2
+Philippines,Earthquake,Orange,12.63,123.21,2005,2
+Iran,Earthquake,Orange,30.75,56.8,2005,2
+Peru,Earthquake,Orange,-5.6567,-76.3661,2005,9
+Ethiopia,Earthquake,Orange,13.35,41.3,2005,9
+Myanmar,Earthquake,Orange,24.6429,94.8071,2005,9
+Pakistan,Earthquake,Orange,35.25,73.8,2005,10
+Pakistan,Earthquake,Red,35.16,73.5,2005,10
+Pakistan,Earthquake,Orange,34.7858,73.1115,2005,10
+Pakistan,Earthquake,Orange,34.89,73.4,2005,10
+Pakistan,Earthquake,Orange,35.16,72.6,2005,10
+Iran,Earthquake,Orange,26.84,55.4,2005,11
+China,Earthquake,Orange,29.7,115.7,2005,11
+Papua New Guinea,Earthquake,Orange,-5.18,145.32,2005,11
+India,Earthquake,Orange,32.3,78.0,2005,11
+Pakistan,Earthquake,Orange,34.8,73.34,2005,12
+Pakistan,Earthquake,Orange,34.91,73.7,2005,12
+Bhutan,Earthquake,Orange,26.95,90.9,2006,2
+Iran,Earthquake,Orange,27.6546,55.6622,2006,3
+Uganda,Earthquake,Orange,0.3067,30.0176,2006,4
+Indonesia,Earthquake,Orange,4.5266,95.9703,2006,4
+Indonesia,Earthquake,Orange,2.0524,96.9997,2006,4
+Indonesia,Earthquake,Red,-8.01,110.29,2006,5
+Iran,Earthquake,Orange,26.9989,55.7948,2006,6
+Russian Federation,Earthquake,Orange,51.8,176.55,2006,6
+Indonesia,Earthquake,Orange,-0.43,123.16,2006,6
+Indonesia,Earthquake,Orange,1.5903,97.2628,2006,7
+Afghanistan,Earthquake,Orange,37.2858,68.7619,2006,7
+Tajikistan,Earthquake,Orange,37.3325,68.7312,2006,7
+China,Earthquake,Orange,24.1414,122.547,2006,7
+Indonesia,Earthquake,Orange,1.758,97.1675,2006,7
+China,Earthquake,Orange,28.042,104.187,2006,8
+Indonesia,Earthquake,Orange,2.549,128.281,2006,11
+China,Earthquake,Orange,22.05,120.55,2006,12
+China,Earthquake,Orange,21.77,120.68,2006,12
+China,Earthquake,Orange,22.089,120.396,2006,12
+China,Earthquake,Red,22.0228,120.539,2006,12
+China,Earthquake,Red,21.8,120.52,2006,12
+Indonesia,Earthquake,Orange,-6.7505,105.548,2006,12
+China,Earthquake,Orange,22.6246,121.93,2007,1
+The Democratic Republic of Congo,Earthquake,Orange,1.8393,30.8525,2007,2
+Japan,Earthquake,Orange,37.45,136.52,2007,3
+Vanuatu,Earthquake,Orange,-20.6663,169.426,2007,3
+Indonesia,Earthquake,Orange,5.3479,94.6083,2007,4
+Philippines,Earthquake,Orange,7.368,126.527,2007,4
+Myanmar,Earthquake,Orange,19.36,95.59,2007,7
+Indonesia,Earthquake,Orange,-3.8376,100.909,2007,10
+Indonesia,Earthquake,Orange,-1.9675,99.9104,2007,10
+Philippines,Earthquake,Orange,16.0884,119.862,2007,11
+Indonesia,Earthquake,Red,-8.1761,118.497,2007,11
+Indonesia,Earthquake,Red,-8.2943,118.36,2007,11
+Indonesia,Earthquake,Orange,-2.8368,101.117,2007,11
+Papua New Guinea,Earthquake,Orange,-5.89,147.06,2007,11
+Papua New Guinea,Earthquake,Orange,-6.0447,146.664,2008,1
+Indonesia,Earthquake,Orange,1.1,97.49,2008,1
+China,Earthquake,Orange,32.61,105.44,2008,5
+Colombia,Earthquake,Orange,4.447,-73.6698,2008,5
+China,Earthquake,Orange,32.7838,105.551,2008,7
+China,Earthquake,Orange,26.2774,101.915,2008,8
+Papua New Guinea,Earthquake,Orange,-6.136,147.315,2008,8
+Iraq,Earthquake,Orange,32.45,47.35,2008,8
+Philippines,Earthquake,Orange,13.4526,120.612,2008,9
+Pakistan,Earthquake,Orange,30.53,67.53,2008,10
+Pakistan,Earthquake,Orange,30.7,67.36,2008,10
+Pakistan,Earthquake,Orange,34.2487,73.8526,2009,2
+Region/tidak teridentifikasi,Earthquake,Orange,-0.72,99.867,2009,9
+American Samoa,Earthquake,Red,-15.3,-171.0,2009,9
+Pakistan,Earthquake,Orange,34.02,70.04,2009,10
+Afghanistan,Earthquake,Orange,36.4342,70.7308,2009,10
+Philippines,Earthquake,Orange,6.56,124.7,2009,10
+Chile,Earthquake,Red,-35.9089,-72.7327,2010,2
+Philippines,Earthquake,Orange,13.8232,120.07,2010,3
+Philippines,Earthquake,Orange,18.4537,120.856,2010,3
+Indonesia,Earthquake,Orange,-8.09,108.05,2010,6
+Indonesia,Earthquake,Orange,-3.4841,100.114,2010,10
+Philippines,Earthquake,Orange,14.97,120.119,2011,7
+Peru,Earthquake,Orange,-14.5149,-76.0093,2011,10
+Peru,Earthquake,Orange,-14.1788,-75.6438,2012,1
+Chile,Earthquake,Orange,-35.183,-71.7922,2012,3
+Philippines,Earthquake,Orange,10.811,126.638,2012,8
+Canada,Earthquake,Orange,52.7417,-132.131,2012,10
+Afghanistan,Earthquake,Orange,34.5167,70.2072,2013,4
+Pakistan,Earthquake,Red,27.26,65.59,2013,9
+Pakistan,Earthquake,Orange,27.39,65.71,2013,9
+Pakistan,Earthquake,Orange,27.29,65.66,2013,9
+Pakistan,Earthquake,Red,27.03,65.52,2013,9
+China,Earthquake,Orange,23.59,121.44,2013,10
+Iraq,Earthquake,Orange,34.31,45.51,2013,11
+Afghanistan,Earthquake,Orange,36.45,69.85,2014,9
+Pakistan,Earthquake,Orange,34.6578,73.3017,2015,2
+Papua New Guinea,Earthquake,Orange,-4.7599,152.5556,2015,3
+Nepal,Earthquake,Red,27.782,85.9971,2015,4
+Nepal,Earthquake,Orange,27.8052,84.8744,2015,4
+Nepal,Earthquake,Red,28.1927,84.8645,2015,4
+Nepal,Earthquake,Red,28.1473,84.7079,2015,4
+India,Earthquake,Orange,26.6165,90.4387,2015,6
+Afghanistan,Earthquake,Red,36.4406,70.7167,2015,10
+Pakistan,Earthquake,Orange,29.6639,70.3527,2015,10
+Myanmar,Earthquake,Orange,22.4973,94.8237,2015,11
+Afghanistan,Earthquake,Orange,36.5002,71.1321,2015,12
+Italy,Earthquake,Orange,42.84,13.11,2016,10
+Philippines,Earthquake,Red,5.5164,125.0933,2017,4
+Indonesia,Earthquake,Orange,-1.2818,120.4515,2017,5
+Mozambique,Earthquake,Orange,-19.4438,34.509,2017,6
+Guatemala,Earthquake,Orange,13.7527,-90.9488,2017,6
+Indonesia,Earthquake,Orange,-1.1518,99.6846,2017,8
+Papua New Guinea,Earthquake,Orange,-5.4748,151.442,2018,3
+Indonesia,Earthquake,Orange,-8.2735,116.4911,2018,7
+Indonesia,Earthquake,Orange,-1.0625,119.9609,2018,9
+Indonesia,Earthquake,Red,-0.1781,119.8401,2018,9
+Peru,Earthquake,Red,-5.796,-75.2975,2019,5
+Panama,Earthquake,Orange,8.449,-82.7677,2019,6
+Philippines,Earthquake,Orange,6.908,125.1534,2019,10
+Philippines,Earthquake,Orange,6.8581,125.0041,2019,10
+Philippines,Earthquake,Orange,6.8016,125.0401,2019,10
+Bosnia & Herzegovina,Earthquake,Orange,43.2415,17.9617,2019,11
+Albania,Earthquake,Orange,41.5205,19.5591,2019,11
+Cuba,Earthquake,Orange,19.421,-78.7627,2020,1
+Greece,Earthquake,Orange,37.9175,26.7901,2020,10
+Croatia,Earthquake,Orange,45.4121,16.2977,2020,12
+Indonesia,Earthquake,Orange,-7.5924,127.5808,2021,12
+Greece,Forest Fire,Orange,38.08165984908528,22.473213414551545,2024,9
+Mozambique,Flood,Orange,-27.822,31.712,2000,1
+Region/tidak teridentifikasi,Flood,Orange,-24.891,-49.304,2000,1
+Madagascar,Flood,Red,-15.783,47.296,2000,2
+Region/tidak teridentifikasi,Flood,Orange,-9.278,125.334,2000,5
+Philippines,Flood,Orange,15.293,120.953,2000,5
+China,Flood,Orange,27.416,109.248,2000,6
+Brazil,Flood,Orange,-9.179,-36.256,2000,7
+India,Flood,Orange,31.806,77.692,2000,7
+Region/tidak teridentifikasi,Flood,Orange,15.811,74.52,2000,7
+Region/tidak teridentifikasi,Flood,Red,14.929,120.823,2000,7
+India,Flood,Orange,26.961,80.468,2000,8
+India,Flood,Red,17.134,79.21,2000,8
+India,Flood,Red,27.094,94.643,2000,8
+Vietnam,Flood,Orange,15.112,103.811,2000,8
+Cambodia,Flood,Red,11.543,106.195,2000,8
+India,Flood,Red,24.084,88.545,2000,9
+Sri Lanka,Flood,Orange,6.196,80.615,2000,9
+Japan,Flood,Orange,34.95,137.306,2000,9
+Philippines,Flood,Orange,13.063,123.715,2000,10
+Vietnam,Flood,Orange,12.292,107.684,2000,10
+China,Flood,Orange,19.706,110.075,2000,10
+Indonesia,Flood,Orange,1.581,99.803,2000,11
+Sri Lanka,Flood,Orange,7.607,81.311,2000,11
+Region/tidak teridentifikasi,Flood,Orange,-0.058,42.267,2000,11
+Philippines,Flood,Orange,14.493,121.177,2000,11
+Tanzania,Flood,Red,-3.147,33.097,2000,12
+Sri Lanka,Flood,Orange,7.946,81.401,2000,12
+Mozambique,Flood,Orange,-16.202,33.562,2001,1
+Bolivia,Flood,Orange,-14.906,-67.148,2001,1
+Bolivia,Flood,Orange,-19.786,-63.947,2001,2
+Philippines,Flood,Orange,8.356,125.845,2001,2
+Indonesia,Flood,Orange,2.393,112.07,2001,2
+Germany,Flood,Orange,47.933,22.643,2001,3
+Ghana,Flood,Orange,5.675,-0.29,2001,6
+India,Flood,Red,24.446,92.006,2001,6
+China,Flood,Orange,22.209,111.647,2001,6
+India,Flood,Red,21.056,84.799,2001,7
+Indonesia,Flood,Orange,0.816,97.754,2001,7
+Region/tidak teridentifikasi,Flood,Red,25.93,89.573,2001,7
+Pakistan,Flood,Orange,34.989,73.261,2001,7
+Philippines,Flood,Red,22.909,110.999,2001,7
+Cambodia,Flood,Red,11.768,105.382,2001,8
+India,Flood,Orange,26.756,83.051,2001,8
+Nigeria,Flood,Orange,11.728,8.698,2001,8
+Thailand,Flood,Orange,18.361,105.953,2001,8
+Iran,Flood,Orange,36.873,56.906,2001,8
+India,Flood,Orange,26.532,84.87,2001,9
+China,Flood,Orange,31.039,104.595,2001,9
+Nicaragua,Flood,Red,22.339,-80.202,2001,10
+India,Flood,Orange,14.841,79.054,2001,10
+Algeria,Flood,Orange,36.683,3.068,2001,11
+Philippines,Flood,Orange,9.177,124.709,2001,11
+Indonesia,Flood,Orange,-7.327,112.792,2002,1
+Senegal,Flood,Orange,15.555,-14.64,2002,1
+Philippines,Flood,Orange,8.251,125.828,2002,1
+Central African Republic,Flood,Orange,-0.076,33.544,2002,4
+India,Flood,Red,25.842,89.27,2002,6
+China,Flood,Orange,25.019,110.702,2002,6
+India,Flood,Orange,20.868,73.662,2002,6
+Russian Federation,Flood,Orange,43.993,43.255,2002,6
+China,Flood,Orange,27.852,116.52,2002,6
+China,Flood,Orange,33.209,108.51,2002,6
+Colombia,Flood,Orange,1.786,-74.037,2002,6
+Vietnam,Flood,Orange,10.502,105.254,2002,7
+Nepal,Flood,Orange,27.696,85.307,2002,7
+Thailand,Flood,Orange,16.772,103.527,2002,8
+Thailand,Flood,Orange,17.159,98.361,2002,8
+South Korea,Flood,Orange,35.438,128.621,2002,8
+China,Flood,Orange,26.778,112.817,2002,8
+Germany,Flood,Orange,48.568,13.029,2002,8
+Vietnam,Flood,Orange,22.564,104.679,2002,8
+China,Flood,Orange,25.571,99.441,2002,8
+United States,Flood,Orange,22.381,-83.98,2002,9
+Vietnam,Flood,Orange,18.578,105.175,2002,9
+Nicaragua,Flood,Orange,20.744,-88.076,2002,9
+Indonesia,Flood,Orange,3.113,97.436,2002,11
+Sri Lanka,Flood,Orange,8.474,80.993,2002,12
+Malawi,Flood,Orange,-14.766,38.875,2003,1
+Kenya,Flood,Red,-0.139,35.198,2003,4
+Argentina,Flood,Orange,-31.579,-60.497,2003,4
+Sri Lanka,Flood,Orange,6.619,80.788,2003,5
+Bangladesh,Flood,Red,26.171,90.854,2003,6
+China,Flood,Red,28.831,118.401,2003,6
+Pakistan,Flood,Red,28.732,72.21,2003,7
+South Sudan,Flood,Orange,15.383,36.459,2003,7
+Nepal,Flood,Orange,28.593,84.053,2003,7
+China,Flood,Red,32.517,115.718,2003,7
+China,Flood,Orange,35.681,107.985,2003,8
+India,Flood,Red,20.626,85.894,2003,8
+Nigeria,Flood,Orange,10.514,7.487,2003,9
+Indonesia,Flood,Orange,-1.042,102.902,2003,12
+Philippines,Flood,Orange,8.882,125.766,2003,12
+Brazil,Flood,Orange,-22.525,-44.679,2004,1
+Madagascar,Flood,Orange,-14.394,49.367,2004,3
+Dominican Republic,Flood,Red,18.526,-71.903,2004,5
+India,Flood,Red,25.499,85.892,2004,6
+Philippines,Flood,Orange,17.503,121.41,2004,6
+China,Flood,Orange,28.089,111.683,2004,6
+Philippines,Flood,Orange,7.021,124.577,2004,7
+Nepal,Flood,Orange,27.086,86.252,2004,7
+China,Flood,Orange,33.422,114.77,2004,7
+China,Flood,Orange,27.876,110.829,2004,7
+China,Flood,Orange,24.001,110.433,2004,7
+South Korea,Flood,Orange,36.715,127.262,2004,7
+Philippines,Flood,Red,15.547,120.754,2004,8
+India,Flood,Orange,21.025,73.764,2004,8
+Haiti,Flood,Red,28.801,-81.966,2004,9
+Colombia,Flood,Orange,9.15,-73.785,2004,10
+Philippines,Flood,Orange,15.179,121.243,2004,11
+Vietnam,Flood,Orange,16.197,107.437,2004,11
+Thailand,Flood,Red,8.184,98.884,2004,12
+Guyana,Flood,Orange,6.608,-58.038,2005,1
+Ethiopia,Flood,Orange,6.272,43.286,2005,4
+China,Flood,Orange,28.715,108.103,2005,5
+China,Flood,Orange,30.677,103.519,2005,6
+India,Flood,Orange,21.433,73.074,2005,6
+India,Flood,Orange,20.977,86.43,2005,6
+China,Flood,Red,23.545,111.322,2005,6
+China,Flood,Orange,26.691,117.773,2005,6
+India,Flood,Orange,16.977,79.965,2005,7
+Pakistan,Flood,Orange,30.923,73.564,2005,7
+India,Flood,Orange,17.984,73.435,2005,7
+India,Flood,Orange,20.991,86.276,2005,7
+India,Flood,Red,27.436,87.013,2005,7
+Thailand,Flood,Orange,19.069,99.369,2005,8
+United States,Flood,Red,30.191,-90.32,2005,8
+China,Flood,Orange,41.858,123.07,2005,8
+Colombia,Flood,Orange,8.521,-75.311,2005,9
+China,Flood,Orange,19.24,110.083,2005,9
+India,Flood,Orange,21.114,82.539,2005,9
+India,Flood,Orange,11.78,78.732,2005,10
+Nicaragua,Flood,Red,14.111,-83.634,2005,10
+India,Flood,Red,21.941,87.935,2005,10
+Jamaica,Flood,Orange,22.483,-83.328,2005,10
+Bangladesh,Flood,Orange,25.641,88.977,2005,10
+Thailand,Flood,Orange,7.205,100.124,2005,11
+Philippines,Flood,Orange,17.02,121.82,2006,1
+Bolivia,Flood,Orange,-16.03,-63.43,2006,1
+Brazil,Flood,Orange,-2.81,-52.29,2006,3
+India,Flood,Orange,26.6,94.02,2006,5
+China,Flood,Orange,26.75,118.57,2006,5
+China,Flood,Orange,27.06,111.06,2006,6
+India,Flood,Orange,25.62,83.67,2006,6
+Philippines,Flood,Orange,15.862,120.74,2006,7
+India,Flood,Orange,20.194,73.824,2006,7
+Pakistan,Flood,Orange,34.61,73.2,2006,7
+China,Flood,Red,26.394,117.284,2006,7
+Nepal,Flood,Orange,28.694,81.306,2006,8
+Philippines,Flood,Orange,16.679,107.206,2006,9
+Philippines,Flood,Orange,17.017,121.817,2006,10
+Ethiopia,Flood,Orange,4.635,44.604,2006,10
+Sri Lanka,Flood,Orange,7.324,80.031,2006,10
+India,Flood,Orange,14.135,79.932,2006,10
+Kenya,Flood,Orange,0.782,39.722,2006,10
+Philippines,Flood,Orange,10.33,106.736,2006,11
+Indonesia,Flood,Orange,4.475,97.505,2006,12
+Indonesia,Flood,Orange,-6.225,106.828,2007,1
+China,Flood,Orange,30.282,107.778,2007,5
+Pakistan,Flood,Orange,34.275,71.87,2007,6
+Colombia,Flood,Orange,8.375,-75.593,2007,6
+Pakistan,Flood,Orange,25.256,67.902,2007,6
+Afghanistan,Flood,Orange,35.278,71.141,2007,6
+Ghana,Flood,Orange,13.038,0.612,2007,7
+Nepal,Flood,Orange,27.777,84.08,2007,7
+Chad,Flood,Orange,11.544,19.049,2007,8
+Dominican Republic,Flood,Orange,18.528,-70.061,2007,10
+Vietnam,Flood,Orange,16.321,107.36,2007,10
+Mexico,Flood,Red,17.669,-92.413,2007,10
+Vietnam,Flood,Orange,11.011,105.514,2007,10
+Philippines,Flood,Orange,17.078,122.01,2007,11
+Indonesia,Flood,Orange,-7.543,111.333,2007,12
+Ecuador,Flood,Orange,-1.248,-79.658,2008,1
+Brazil,Flood,Orange,-5.36,-42.685,2008,3
+Sri Lanka,Flood,Orange,7.18,80.77,2008,5
+China,Flood,Orange,32.56,114.41,2008,7
+Ukraine,Flood,Orange,48.17,24.38,2008,7
+Bangladesh,Flood,Orange,21.02,90.21,2008,8
+India,Flood,Red,27.044,94.55,2008,8
+India,Flood,Red,20.952,84.406,2008,9
+Zambia,Flood,Orange,-32.456,151.35,2009,2
+Bangladesh,Flood,Orange,5.733,-0.1,2009,5
+China,Flood,Orange,16.454,2.936,2009,8
+Vietnam,Flood,Orange,14.902,107.982,2009,9
+Saudi Arabia,Flood,Orange,21.239,40.228,2009,11
+Bangladesh,Flood,Orange,22.152,89.509,2010,3
+Brazil,Flood,Orange,-6.356,-37.782,2010,6
+Pakistan,Flood,Red,33.363,73.257,2010,7
+Thailand,Flood,Orange,8.666,99.277,2011,3
+China,Flood,Red,27.896,114.478,2011,6
+India,Flood,Orange,28.524,80.926,2011,7
+Thailand,Flood,Orange,17.038,102.822,2011,8
+Cambodia,Flood,Orange,12.004,105.501,2011,8
+Pakistan,Flood,Orange,25.012,69.066,2011,8
+India,Flood,Orange,26.375,86.242,2011,8
+India,Flood,Orange,22.305,88.345,2011,8
+United States,Flood,Orange,40.186,-74.063,2011,8
+Philippines,Flood,Orange,17.343,121.548,2011,9
+Mexico,Flood,Orange,18.28,-100.833,2011,10
+Colombia,Flood,Orange,4.64,-73.94,2011,11
+Kenya,Flood,Orange,0.385,36.116,2011,11
+Mozambique,Flood,Orange,-21.452,34.072,2012,1
+Brazil,Flood,Orange,-10.49,-67.987,2012,2
+India,Flood,Orange,26.565,92.435,2012,6
+Bangladesh,Flood,Orange,22.172,92.098,2012,6
+China,Flood,Orange,33.455,106.943,2012,6
+Myanmar,Flood,Orange,16.591,97.853,2012,7
+North Korea,Flood,Orange,38.779,126.027,2012,7
+China,Flood,Orange,31.415,113.04,2012,7
+Nigeria,Flood,Orange,9.301,12.108,2012,8
+Niger,Flood,Orange,14.608,3.881,2012,8
+South Sudan,Flood,Orange,9.691,30.218,2012,8
+Pakistan,Flood,Orange,28.044,68.775,2012,9
+Nigeria,Flood,Orange,5.504,6.339,2012,9
+India,Flood,Red,26.803,93.637,2012,9
+Vietnam,Flood,Orange,19.056,105.504,2012,10
+Mozambique,Flood,Orange,-24.801,32.677,2013,1
+India,Flood,Red,27.387,94.918,2013,6
+Canada,Flood,Orange,51.243,-109.647,2013,6
+India,Flood,Red,32.713,76.613,2013,6
+China,Flood,Orange,50.532,130.271,2013,8
+Cambodia,Flood,Orange,12.658,105.084,2013,9
+Thailand,Flood,Red,13.081,101.694,2013,9
+Bolivia,Flood,Orange,-13.389,-64.014,2014,1
+Afghanistan,Flood,Orange,35.834,66.434,2014,4
+Paraguay,Flood,Orange,-24.355,-53.547,2014,6
+China,Flood,Orange,26.439,112.358,2014,6
+South Sudan,Flood,Orange,10.213,31.001,2014,7
+China,Flood,Orange,21.495,107.508,2014,7
+Nepal,Flood,Orange,28.983,81.973,2014,8
+Bangladesh,Flood,Orange,24.566,90.633,2014,8
+Pakistan,Flood,Orange,33.944,75.341,2014,9
+Philippines,Flood,Orange,14.657,121.612,2014,9
+Sri Lanka,Flood,Red,7.909,80.983,2014,12
+Malaysia,Flood,Orange,4.725,102.164,2014,12
+Philippines,Flood,Orange,8.656,124.903,2014,12
+Malawi,Flood,Orange,-18.795,35.356,2015,1
+China,Flood,Orange,27.032,114.981,2015,5
+Pakistan,Flood,Red,34.343,72.274,2015,7
+India,Flood,Orange,26.207,82.617,2015,7
+Myanmar,Flood,Orange,20.175,95.533,2015,7
+India,Flood,Orange,11.828,78.855,2015,11
+Paraguay,Flood,Orange,-26.037,-55.848,2015,12
+Kenya,Flood,Orange,-2.036,39.513,2015,12
+Pakistan,Flood,Orange,33.054,71.779,2016,3
+China,Flood,Orange,27.976,114.239,2016,6
+India,Flood,Orange,25.61,85.19,2016,7
+Vietnam,Flood,Orange,16.004,107.68,2016,10
+Thailand,Flood,Orange,7.305,100.061,2016,12
+Philippines,Flood,Orange,7.871,122.727,2017,1
+Peru,Flood,Orange,-11.904,-75.423,2017,3
+Sri Lanka,Flood,Orange,6.59,80.614,2017,5
+Laos,Flood,Red,14.773,106.495,2018,7
+India,Flood,Orange,9.919,76.403,2018,8
+Nigeria,Flood,Orange,8.469,8.151,2018,8
+Brazil,Flood,Orange,-20.135,-44.173,2019,1
+Iran,Flood,Orange,28.289,59.648,2019,3
+Mozambique,Flood,Red,-15.178,36.432,2019,3
+India,Flood,Orange,16.1998058,77.3440831,2019,6
+China,Flood,Red,30.66919595,104.121886030782,2019,7
+Myanmar,Flood,Orange,16.8221824,96.3475503338991,2019,7
+Pakistan,Flood,Orange,33.681074,70.32389,2019,7
+British Virgin Is,Flood,Red,26.70673275,-78.872088561399,2019,8
+Nigeria,Flood,Orange,12.1942921,14.3676352,2019,10
+South Sudan,Flood,Orange,9.9656487,33.8079669,2019,10
+Indonesia,Flood,Orange,-0.5023218,117.1228641,2019,12
+Kenya,Flood,Orange,2.76556575,35.5977228218592,2020,4
+Somalia,Flood,Orange,2.042778,45.338564,2020,5
+South Sudan,Flood,Orange,6.2124362,31.5640276,2020,7
+Region/tidak teridentifikasi,Flood,Orange,-14.9061192,50.2780918,2021,1
+Bangladesh,Flood,Red,23.4559809,85.2557301,2021,5
+China,Flood,Red,37.870009,112.5452739,2021,6
+India,Flood,Red,31.23957275,77.7197933703609,2021,7
+China,Flood,Orange,37.0,112.0,2021,9
+Brazil,Flood,Orange,-18.5264844,-44.1588654,2021,11
+China,Flood,Orange,23.746777,114.6954482,2022,5
+Pakistan,Flood,Red,35.9999972,75.0000023,2022,6
+Ethiopia,Flood,Orange,8.2503656,34.5877344,2022,8
+Nigeria,Flood,Red,4.7629786,6.028898,2022,9
+Philippines,Flood,Orange,11.32782725,124.997556122154,2022,12
+Somalia,Flood,Orange,2.3372449,42.2849308,2023,3
+China,Flood,Orange,30.1533727,120.0760437,2023,6
+Kenya,Flood,Orange,1.4419683,38.4313975,2023,10
+Somalia,Flood,Orange,8.3676771,49.083416,2023,10
+Ethiopia,Flood,Orange,7.2629844,43.5360531,2023,11
+France,Flood,Orange,47.2186371,-1.5541362,2023,12
+Germany,Flood,Orange,52.8398531,9.075962,2023,12
+Indonesia,Flood,Orange,-4.4910206,136.5084106,2024,2
+Burundi,Flood,Orange,-2.9666868,29.1943658,2024,3
+Tanzania,Flood,Orange,-6.8160837,39.2803583,2024,3
+Kazakhstan,Flood,Orange,47.6605827,50.806203,2024,3
+Brazil,Flood,Orange,-8.1356327,-35.8566421,2024,4
+Kenya,Flood,Orange,-1.2832533,36.8172449,2024,4
+Ethiopia,Flood,Orange,8.9901969,35.8239985,2024,4
+India,Flood,Orange,27.1303344,80.859666,2024,6
+Chad,Flood,Orange,13.5820827,14.3788329,2024,9
+Spain,Flood,Orange,39.4177902,-2.6232332,2024,10
+The Democratic Republic of Congo,Flood,Orange,-5.9010019,29.1778624,2025,3
+Bolivia,Flood,Orange,-16.5063698,-68.1080335,2025,4
+China,Flood,Orange,29.5555987,106.5653809,2025,5
+United States,Flood,Orange,39.1134562,-94.626497,2025,6
+Off-shore,Tropical Cyclone,Red,18.299999237,97.5,2008,4
+Japan,Tropical Cyclone,Orange,34.3999999997814,136.600000000219,2011,5
+China,Tropical Cyclone,Orange,24.8999999997814,118.700000000439,2011,8
+Dominican Republic,Tropical Cyclone,Orange,45.2999999995609,-71.2999999995609,2011,8
+Philippines,Tropical Cyclone,Orange,18.1000000002186,107.399999999781,2011,9
+Philippines,Tropical Cyclone,Orange,21.3999999997814,106.100000000219,2011,9
+India,Tropical Cyclone,Orange,11.7000000004391,79.1000000002186,2011,12
+Mozambique,Tropical Cyclone,Orange,-31.0,43.2999999995609,2012,1
+China,Tropical Cyclone,Orange,27.0,119.299999999561,2012,7
+China,Tropical Cyclone,Orange,35.0,119.200000000439,2012,7
+China,Tropical Cyclone,Red,22.2999999995609,112.200000000439,2012,7
+China,Tropical Cyclone,Red,34.5,126.5,2012,8
+Japan,Tropical Cyclone,Red,41.6000000002186,126.200000000439,2012,8
+India,Tropical Cyclone,Orange,12.6000000002186,80.0,2012,10
+Cuba,Tropical Cyclone,Orange,39.7999999995609,-75.3999999997814,2012,10
+Vietnam,Tropical Cyclone,Red,21.3999999997814,106.899999999781,2012,10
+Philippines,Tropical Cyclone,Red,18.2999999995609,119.200000000439,2012,11
+Madagascar,Tropical Cyclone,Orange,-27.0,57.5,2013,2
+Mexico,Tropical Cyclone,Orange,18.5,-95.0,2013,5
+China,Tropical Cyclone,Orange,21.7999999995609,106.399999999781,2013,7
+China,Tropical Cyclone,Orange,27.3999999997814,120.299999999561,2013,9
+Laos,Tropical Cyclone,Orange,17.7999999995609,105.899999999781,2013,9
+Philippines,Tropical Cyclone,Orange,18.6000000002186,112.299999999561,2013,10
+India,Tropical Cyclone,Orange,15.0,81.8999999997814,2013,11
+Miscellaneous (French) Indian Ocean Islands,Tropical Cyclone,Red,-32.2999999995609,45.2999999995609,2013,12
+Madagascar,Tropical Cyclone,Orange,-17.0,46.1000000002186,2014,3
+China,Tropical Cyclone,Orange,25.7999999995609,119.0,2014,7
+Japan,Tropical Cyclone,Orange,38.4,125.4,2015,6
+China,Tropical Cyclone,Red,25.5,118.8,2015,7
+India,Tropical Cyclone,Orange,22.5,91.8,2015,7
+Cuba,Tropical Cyclone,Orange,21.5,-75.9,2015,8
+Philippines,Tropical Cyclone,Orange,36.4,131.6,2015,8
+Japan,Tropical Cyclone,Red,25.0,119.1,2015,9
+Off-shore,Tropical Cyclone,Orange,14.2,47.5,2015,10
+Off-shore,Tropical Cyclone,Red,25.3,-100.6,2015,10
+Off-shore,Tropical Cyclone,Orange,-29.5,175.3,2015,12
+Fiji,Tropical Cyclone,Red,-25.2,172.8,2016,2
+Off-shore,Tropical Cyclone,Orange,-14.3,-168.4,2016,4
+Off-shore,Tropical Cyclone,Orange,22.8,113.5,2016,7
+Off-shore,Tropical Cyclone,Orange,20.1,106.3,2016,7
+United States,Tropical Cyclone,Red,35.4,-72.0,2016,9
+South Korea,Tropical Cyclone,Orange,36.2,131.3,2016,9
+China,Tropical Cyclone,Red,25.0,118.9,2016,9
+Sri Lanka,Tropical Cyclone,Orange,10.5,80.7,2016,11
+Nicaragua,Tropical Cyclone,Orange,9.0,-94.0,2016,11
+Philippines,Tropical Cyclone,Red,12.9,113.3,2016,12
+Bangladesh,Tropical Cyclone,Red,22.9,92.0,2017,5
+China,Tropical Cyclone,Orange,25.9,119.3,2017,7
+Anguilla,Tropical Cyclone,Red,32.4,-84.9,2017,8
+United States,Tropical Cyclone,Orange,31.7,-92.3,2017,8
+China,Tropical Cyclone,Orange,22.2,112.9,2017,8
+Region/tidak teridentifikasi,Tropical Cyclone,Red,42.0,-43.9,2017,9
+India,Tropical Cyclone,Orange,18.2,70.6,2017,11
+Vietnam,Tropical Cyclone,Orange,8.4,104.4,2017,12
+Oman,Tropical Cyclone,Orange,17.1,53.4,2018,5
+North Korea,Tropical Cyclone,Orange,39.8,137.0,2018,9
+Northern Mariana Islands,Tropical Cyclone,Red,20.6,116.3,2018,10
+Region/tidak teridentifikasi,Tropical Cyclone,Orange,-26.8,69.8,2019,3
+Region/tidak teridentifikasi,Tropical Cyclone,Red,21.3,86.2,2019,4
+Region/tidak teridentifikasi,Tropical Cyclone,Orange,21.2,106.6,2019,7
+The Bahamas,Tropical Cyclone,Orange,52.1,-53.4,2019,8
+Vietnam,Tropical Cyclone,Orange,17.4,106.4,2019,8
+China,Tropical Cyclone,Orange,38.0,131.8,2019,9
+Bangladesh,Tropical Cyclone,Red,23.0,90.8,2019,10
+Philippines,Tropical Cyclone,Red,12.2,113.5,2019,11
+Philippines,Tropical Cyclone,Orange,14.6,112.1,2019,12
+The Bahamas,Tropical Cyclone,Orange,47.5,-71.8,2020,7
+North Korea,Tropical Cyclone,Red,40.7,128.9,2020,8
+North Korea,Tropical Cyclone,Red,35.5,129.0,2020,8
+United States,Tropical Cyclone,Orange,35.1,-92.0,2020,8
+North Korea,Tropical Cyclone,Red,41.6,125.8,2020,8
+Nicaragua,Tropical Cyclone,Red,33.3,-76.8,2020,10
+Philippines,Tropical Cyclone,Red,13.9,109.2,2020,10
+Mexico,Tropical Cyclone,Orange,38.8,-75.3,2020,10
+Vietnam,Tropical Cyclone,Red,15.4,108.5,2020,10
+India,Tropical Cyclone,Red,12.3,79.4,2020,11
+Fiji,Tropical Cyclone,Orange,-23.1,179.6,2021,1
+St. Vincent & the Grenadines,Tropical Cyclone,Orange,43.0,-69.5,2021,6
+Oman,Tropical Cyclone,Orange,23.8,57.4,2021,9
+Madagascar,Tropical Cyclone,Red,-28.3,41.8,2022,1
+Mexico,Tropical Cyclone,Orange,17.3,-94.9,2022,5
+Mexico,Tropical Cyclone,Orange,24.0,-105.0,2022,9
+Cuba,Tropical Cyclone,Red,37.3,-78.2,2022,9
+Madagascar,Tropical Cyclone,Red,-17.5,36.9,2023,2
+Japan,Tropical Cyclone,Orange,38.7,127.4,2023,7
+China,Tropical Cyclone,Red,23.7,117.3,2023,8
+China,Tropical Cyclone,Red,20.8,110.3,2023,9
+Jamaica,Tropical Cyclone,Red,33.9,-93.7,2024,6
+Philippines,Tropical Cyclone,Orange,23.0,120.9,2024,9
+China,Tropical Cyclone,Red,32.2,126.1,2024,10
+India,Tropical Cyclone,Orange,12.1,79.9,2024,11
+Madagascar,Tropical Cyclone,Orange,-32.49,49.04,2025,2
+Miscellaneous (French) Indian Ocean Islands,Tropical Cyclone,Red,-32.41,56.82,2025,2
+Australia,Drought,Orange,-33.5,144.5,2018,2
+Madagascar,Drought,Orange,-19.498,46.464,2018,3
+China,Drought,Orange,18.303,80.962,2018,6
+India,Drought,Orange,25.391,68.889,2018,7
+Guatemala,Drought,Orange,15.834,-91.497,2018,7
+Belize,Drought,Orange,17.999,-90.0,2018,7
+Cambodia,Drought,Orange,16.099,104.192,2018,8
+Afghanistan,Drought,Orange,36.251,72.755,2018,8
+Afghanistan,Drought,Red,34.5,63.5,2018,8
+Belize,Drought,Orange,15.357,-87.068,2018,9
+Guatemala,Drought,Orange,17.253,-92.169,2018,9
+Angola,Drought,Red,-19.807,26.836,2018,10
+Philippines,Drought,Orange,10.023,123.23,2018,10
+The Democratic Republic of Congo,Drought,Orange,3.637,30.911,2018,10
+Dominican Republic,Drought,Orange,19.114,-70.697,2018,11
+Afghanistan,Drought,Orange,30.864,62.876,2018,11
+Peru,Drought,Orange,-13.333,-73.668,2018,11
+Bolivia,Drought,Orange,-10.415,-61.314,2018,12
+India,Drought,Red,8.828,79.198,2018,12
+Kenya,Drought,Red,1.249,37.752,2019,2
+India,Drought,Red,19.833,76.244,2019,2
+Botswana,Drought,Red,-22.721,31.814,2019,3
+Indonesia,Drought,Orange,-1.561,120.443,2019,4
+China,Drought,Orange,30.035,116.729,2019,5
+Botswana,Drought,Orange,-26.127,29.973,2019,5
+Argentina,Drought,Orange,-30.702,-63.669,2019,6
+Australia,Drought,Orange,-29.708,149.759,2019,6
+Indonesia,Drought,Orange,-2.956,103.94,2019,6
+Mauritania,Drought,Orange,17.495,-14.102,2019,6
+Dominican Republic,Drought,Orange,19.034,-70.774,2020,2
+Madagascar,Drought,Orange,-19.913,44.993,2020,2
+Mozambique,Drought,Orange,-22.187,34.367,2020,2
+Region/tidak teridentifikasi,Drought,Orange,-31.893,24.396,2020,3
+Mexico,Drought,Orange,21.999,-101.003,2020,5
+Mexico,Drought,Orange,34.165,-104.831,2020,5
+Mexico,Drought,Orange,30.801,-106.379,2020,6
+Kazakhstan,Drought,Orange,52.691,62.92,2021,4
+Brazil,Drought,Orange,-7.453,-46.754,2022,9
+Bolivia,Drought,Orange,-15.867,-65.017,2023,8
+Moldova,Drought,Orange,48.326,35.017,2024,3
+Afghanistan,Drought,Orange,36.817,59.847,2024,10
+Mexico,Drought,Orange,31.291,-107.399,2025,2
+Region/tidak teridentifikasi,Eruption,Orange,1.683333,127.883333,2012,2
+Region/tidak teridentifikasi,Eruption,Red,-1.697222,101.264444,2012,7
+Region/tidak teridentifikasi,Eruption,Orange,-4.08,145.037222,2013,6
+Indonesia,Eruption,Orange,-8.34,115.51,2017,11
+United States,Eruption,Orange,19.421097,-155.286762,2018,5
+Philippines,Eruption,Orange,14.002,120.993,2021,2
+The Democratic Republic of Congo,Eruption,Red,-1.52,29.25,2021,5
+Spain,Eruption,Orange,28.57,-17.83,2021,9
+Tonga,Eruption,Red,-20.536,-175.382,2021,12
+Philippines,Eruption,Orange,13.257,123.685,2023,6
+Indonesia,Eruption,Orange,-8.542,122.775,2024,10
+Indonesia,Eruption,Orange,-8.542,122.775,2025,2
+Philippines,Eruption,Orange,10.412,123.132,2025,4
+Philippines,Eruption,Orange,12.769,124.056,2025,4
+Indonesia,Eruption,Orange,-8.542,122.775,2025,6
